@@ -21,3 +21,4 @@ Assumptions, under which phrank determines inheritance and which cdtor is constr
 * C++ class can have several constructors and only one destructor.
 * Virtual table can belong to exactly one C++ class.
 * Constructors and destructors can belong to exactly one C++ class.
+* Constructors cannot have negative offsets to this pointers.
