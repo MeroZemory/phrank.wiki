@@ -20,3 +20,4 @@ Assumptions, under which phrank determines inheritance and which cdtor is constr
 * Destructor only calls destructors of parent classes (with this pointer as arg 0), constructors - only constructors of parent classes.
 * C++ class can have several constructors and only one destructor.
 * Virtual table can belong to exactly one C++ class.
+* Constructors and destructors can belong to exactly one C++ class.
