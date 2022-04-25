@@ -1,1 +1,1 @@
-Empty for now
+Described in docstring comments [here](https://github.com/Mizari/phrank/blob/master/phrank_api.py)
